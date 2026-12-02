@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-02",
+  "feedDate": "Today · 2 Dec 2026",
+  "session": "2026-12-02",
+  "marketOpenToday": true,
+  "letter": "P",
+  "postIndex": 20,
+  "coverKind": "watchlist",
+  "cut": 30.0,
+  "story": "story_watchlist.jpg",
+  "comment": "How do you read Anant Raj today? Up, down or watch: drop your call below.",
+  "hashtags": [
+    "#StockMarketIndia",
+    "#StockMarketNews",
+    "#AIStocks",
+    "#Nifty50",
+    "#AnantRaj"
+  ],
+  "watchlist": [
+    {
+      "name": "Anant Raj",
+      "ticker": "ANANTRAJ",
+      "label": "Up",
+      "story": 4,
+      "lastClose": 456.9,
+      "closeDate": "2026-12-01"
+    },
+    {
+      "name": "Bharat Petroleum Corporation",
+      "ticker": "BPCL",
+      "label": "Up",
+      "story": 5,
+      "lastClose": 302.6,
+      "closeDate": "2026-12-01"
+    },
+    {
+      "name": "Apollo Tyres",
+      "ticker": "APOLLOTYRE",
+      "label": "Up",
+      "story": 6,
+      "lastClose": 428.25,
+      "closeDate": "2026-12-01"
+    },
+    {
+      "name": "Welspun Corp",
+      "ticker": "WELCORP",
+      "label": "Up",
+      "story": 8,
+      "lastClose": 2361.8,
+      "closeDate": "2026-12-01"
+    }
+  ],
+  "cards": [
+    {
+      "n": 1,
+      "title": "SoftBank arm sells 1.2% of Meesho in ₹1,406-crore block deal at a 3% discount",
+      "short": "SoftBank arm sells 1.2% of Meesho in ₹1,406-crore block deal at a 3% discount",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_01.jpg",
+      "movers": [
+        "MEESHO:Watch"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Nifty falls 257 points to 25,893 ahead of RBI policy; resistance seen near 26,000",
+      "short": "Nifty falls 257 points to 25,893 ahead of RBI policy",
+      "source": "CNBC-TV18",
+      "block": "chart",
+      "file": "slide_02.jpg",
+      "movers": []
+    },
+    {
+      "n": 3,
+      "title": "Tata Steel scraps ₹28,000-crore APL Apollo asset sale; cuts acquisition outlay to ₹26,400 crore",
+      "short": "Tata Steel scraps ₹28,000-crore APL Apollo asset sale",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_03.jpg",
+      "movers": [
+        "APLAPOLLO:Watch",
+        "TATASTEEL:Watch"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Asian markets rise for a fifth session as a 4.7% jump in a US chip index lifts AI optimism",
+      "short": "Asian markets rise for a fifth session",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_04.jpg",
+      "movers": [
+        "ANANTRAJ:Up",
+        "KAYNES:Up",
+        "NETWEB:Up",
+        "SIEMENS:Up"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "BPCL in talks to sell 20% stake in new Southern India refinery to Saudi Aramco",
+      "short": "BPCL in talks to sell 20% stake in new Southern India refinery to Saudi Aramco",
+      "source": "Hindu BusinessLine",
+      "block": "who",
+      "file": "slide_05.jpg",
+      "movers": [
+        "BPCL:Up"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Crude oil holds near $95 as tanker attacks in the Persian Gulf keep West Asia tensions high",
+      "short": "Crude oil holds near $95",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_06.jpg",
+      "movers": [
+        "APOLLOTYRE:Up",
+        "CEATLTD:Up",
+        "MRF:Up",
+        "ASTRAL:Up"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Royal Enfield November sales rise 10% to 1.10 lakh units, miss CNBC-TV18 poll estimate",
+      "short": "Royal Enfield November sales rise 10% to 1.10 lakh units, miss CNBC-TV18 poll estimate",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_07.jpg",
+      "movers": [
+        "EICHERMOT:Watch"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Welspun Corp associate East Pipes signs ₹1,140 crore contracts with Saudi Aramco",
+      "short": "Welspun Corp associate East Pipes signs ₹1,140 crore contracts with Saudi Aramco",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_08.jpg",
+      "movers": [
+        "WELCORP:Up"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Gold and silver fall as strong US jobs data lifts the dollar and Treasury yields",
+      "short": "Gold and silver fall",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_09.jpg",
+      "movers": [
+        "IIFL:Watch",
+        "MANAPPURAM:Watch",
+        "MUTHOOTFIN:Watch"
+      ]
+    }
+  ],
+  "warnings": []
+}
