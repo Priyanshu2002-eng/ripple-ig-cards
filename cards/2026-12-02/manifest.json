@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-02",
+  "feedDate": "Today · 2 Dec 2026",
+  "session": "2026-12-02",
+  "marketOpenToday": true,
+  "letter": "P",
+  "postIndex": 20,
+  "coverKind": "watchlist",
+  "cut": 30.0,
+  "story": "story_watchlist.jpg",
+  "comment": "How do you read Bharat Petroleum Corporation today? Up, down or watch: drop your call below.",
+  "hashtags": [
+    "#StockMarketIndia",
+    "#StockMarketNews",
+    "#CrudeOil",
+    "#AIStocks",
+    "#BharatPetroleumCorporation"
+  ],
+  "watchlist": [
+    {
+      "name": "Bharat Petroleum Corporation",
+      "ticker": "BPCL",
+      "label": "Up",
+      "story": 3,
+      "lastClose": 311.5,
+      "closeDate": "2026-11-30"
+    },
+    {
+      "name": "Apollo Tyres",
+      "ticker": "APOLLOTYRE",
+      "label": "Up",
+      "story": 5,
+      "lastClose": 425.25,
+      "closeDate": "2026-11-30"
+    },
+    {
+      "name": "Anant Raj",
+      "ticker": "ANANTRAJ",
+      "label": "Up",
+      "story": 6,
+      "lastClose": 447.15,
+      "closeDate": "2026-11-30"
+    },
+    {
+      "name": "Welspun Corp",
+      "ticker": "WELCORP",
+      "label": "Up",
+      "story": 7,
+      "lastClose": 2319.8,
+      "closeDate": "2026-11-30"
+    }
+  ],
+  "cards": [
+    {
+      "n": 1,
+      "title": "Tata Steel scraps ₹28,000-crore APL Apollo asset sale; cuts acquisition outlay to ₹26,400 crore",
+      "short": "Tata Steel scraps ₹28,000-crore APL Apollo asset sale",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_01.jpg",
+      "movers": [
+        "APLAPOLLO:Watch",
+        "TATASTEEL:Watch"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Meesho block deal: SoftBank arm SVF Meerkat to sell 1.2% stake for ₹1,406 crore",
+      "short": "Meesho block deal: SoftBank arm SVF Meerkat to sell 1.2% stake for ₹1,406 crore",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_02.jpg",
+      "movers": [
+        "MEESHO:Watch"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "BPCL in talks to sell 20% stake in new Southern India refinery to Saudi Aramco",
+      "short": "BPCL in talks to sell 20% stake in new Southern India refinery to Saudi Aramco",
+      "source": "Hindu BusinessLine",
+      "block": "who",
+      "file": "slide_03.jpg",
+      "movers": [
+        "BPCL:Up"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "FII return unlikely despite 7.5% GDP growth in FY27: DBS, BlackRock and Nomura",
+      "short": "FII return unlikely despite 7.5% GDP growth in FY27: DBS, BlackRock and Nomura",
+      "source": "Hindu BusinessLine",
+      "block": "chart",
+      "file": "slide_04.jpg",
+      "movers": []
+    },
+    {
+      "n": 5,
+      "title": "Brent rebounds above $91/barrel as West Asia tensions flare",
+      "short": "Brent rebounds above $91/barrel as West Asia tensions flare",
+      "source": "Mint",
+      "block": "who",
+      "file": "slide_05.jpg",
+      "movers": [
+        "BPCL:Up",
+        "APOLLOTYRE:Up",
+        "CEATLTD:Up",
+        "MRF:Up"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Asian markets rise for fifth consecutive session as US chip rally revives AI optimism",
+      "short": "Asian markets rise for fifth consecutive session",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_06.jpg",
+      "movers": [
+        "ANANTRAJ:Up",
+        "KAYNES:Up",
+        "SIEMENS:Up",
+        "NETWEB:Up"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Welspun Corp associate East Pipes signs ₹1,140 crore contracts with Saudi Aramco",
+      "short": "Welspun Corp associate East Pipes signs ₹1,140 crore contracts with Saudi Aramco",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_07.jpg",
+      "movers": [
+        "WELCORP:Up"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Ashok Leyland sells 18,726 vehicles in November, falls short of Street estimates",
+      "short": "Ashok Leyland sells 18,726 vehicles in November, falls short of Street estimates",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_08.jpg",
+      "movers": [
+        "ASHOKLEY:Watch"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Gold, silver prices today: Factors driving the latest decline",
+      "short": "Gold, silver prices today: Factors driving the latest decline",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_09.jpg",
+      "movers": [
+        "IIFL:Watch",
+        "MANAPPURAM:Watch",
+        "MUTHOOTFIN:Watch"
+      ]
+    }
+  ],
+  "warnings": []
+}
