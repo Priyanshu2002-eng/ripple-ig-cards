@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-03",
+  "feedDate": "Today · 3 Dec 2026",
+  "session": "2026-12-03",
+  "marketOpenToday": true,
+  "letter": "P",
+  "postIndex": 20,
+  "coverKind": "watchlist",
+  "cut": 30.0,
+  "story": "story_watchlist.jpg",
+  "comment": "How do you read Shakti Pumps today? Up, down or watch: drop your call below.",
+  "hashtags": [
+    "#StockMarketIndia",
+    "#StockMarketNews",
+    "#RBI",
+    "#AIStocks",
+    "#ShaktiPumps"
+  ],
+  "watchlist": [
+    {
+      "name": "Shakti Pumps",
+      "ticker": "SHAKTIPUMP",
+      "label": "Up",
+      "story": 4,
+      "lastClose": 362.6,
+      "closeDate": "2026-12-01"
+    },
+    {
+      "name": "Larsen & Toubro",
+      "ticker": "LT",
+      "label": "Up",
+      "story": 5,
+      "lastClose": 4132.3999,
+      "closeDate": "2026-12-01"
+    },
+    {
+      "name": "Persistent Systems",
+      "ticker": "PERSISTENT",
+      "label": "Up",
+      "story": 8,
+      "lastClose": 6290.0,
+      "closeDate": "2026-12-01"
+    },
+    {
+      "name": "Apollo Tyres",
+      "ticker": "APOLLOTYRE",
+      "label": "Up",
+      "story": 9,
+      "lastClose": 428.25,
+      "closeDate": "2026-12-01"
+    }
+  ],
+  "cards": [
+    {
+      "n": 1,
+      "title": "SoftBank sells 1.58% of Meesho for ₹1,882 crore; Paytm block deal is ₹2,233 crore",
+      "short": "SoftBank sells 1.58% of Meesho for ₹1,882 crore",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_01.jpg",
+      "movers": [
+        "MEESHO:Watch",
+        "PAYTM:Watch"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Tata Steel restructures APL Apollo deal as equity-only investment; proxy adviser backs the change",
+      "short": "Tata Steel restructures APL Apollo deal",
+      "source": "Mint",
+      "block": "who",
+      "file": "slide_02.jpg",
+      "movers": [
+        "APLAPOLLO:Watch",
+        "TATASTEEL:Watch"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Jio and Accenture launch ₹4,460 crore AI venture aimed at the US and Europe",
+      "short": "Jio and Accenture launch ₹4,460 crore AI venture aimed at the US and Europe",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_03.jpg",
+      "movers": [
+        "RELIANCE:Watch"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Shakti Pumps wins ₹472 crore Maharashtra order for 20,000 solar water pumps",
+      "short": "Shakti Pumps wins ₹472 crore Maharashtra order for 20,000 solar water pumps",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_04.jpg",
+      "movers": [
+        "SHAKTIPUMP:Up"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "L&T bags ₹5,000-10,000 crore order for Bengaluru airport Terminal-2 expansion",
+      "short": "L&T bags ₹5,000-10,000 crore order for Bengaluru airport Terminal-2 expansion",
+      "source": "Hindu BusinessLine",
+      "block": "who",
+      "file": "slide_05.jpg",
+      "movers": [
+        "LT:Up"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Nifty may open higher at 25,883 after two losing days; RBI decides on Friday",
+      "short": "Nifty may open higher at 25,883 after two losing days",
+      "source": "Mint",
+      "block": "chart",
+      "file": "slide_06.jpg",
+      "movers": []
+    },
+    {
+      "n": 7,
+      "title": "CCI clears ITC Infotech's purchase of 22.106% in Happiest Minds, ahead of a merger",
+      "short": "CCI clears ITC Infotech's purchase of 22.106% in Happiest Minds, ahead of a merger",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_07.jpg",
+      "movers": [
+        "HAPPSTMNDS:Watch",
+        "ITC:Watch"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Nvidia slips 3% after Jensen Huang does not deny reports of chip smuggling to China",
+      "short": "Nvidia slips 3%",
+      "source": "Mint",
+      "block": "who",
+      "file": "slide_08.jpg",
+      "movers": [
+        "PERSISTENT:Up",
+        "POWERINDIA:Down",
+        "CGPOWER:Down",
+        "TCS:Up"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Oil surges as the Hormuz crisis intensifies; Brent around $96",
+      "short": "Oil surges as the Hormuz crisis intensifies",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_09.jpg",
+      "movers": [
+        "APOLLOTYRE:Up",
+        "CEATLTD:Up",
+        "MRF:Up",
+        "ASTRAL:Up"
+      ]
+    }
+  ],
+  "warnings": []
+}
