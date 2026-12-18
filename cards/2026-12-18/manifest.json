@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-18",
+  "feedDate": "Today · 18 Dec 2026",
+  "session": "2026-12-18",
+  "marketOpenToday": true,
+  "letter": "P",
+  "postIndex": 20,
+  "coverKind": "watchlist",
+  "cut": 30.0,
+  "story": "story_watchlist.jpg",
+  "comment": "How do you read Apollo Tyres today? Up, down or watch: drop your call below.",
+  "hashtags": [
+    "#StockMarketIndia",
+    "#StockMarketNews",
+    "#CrudeOil",
+    "#AIStocks",
+    "#ApolloTyres"
+  ],
+  "watchlist": [
+    {
+      "name": "Apollo Tyres",
+      "ticker": "APOLLOTYRE",
+      "label": "Up",
+      "story": 1,
+      "lastClose": 442.25,
+      "closeDate": "2026-12-17"
+    },
+    {
+      "name": "One 97 Communications",
+      "ticker": "PAYTM",
+      "label": "Up",
+      "story": 6,
+      "lastClose": 1660.8,
+      "closeDate": "2026-12-17"
+    },
+    {
+      "name": "KEC International",
+      "ticker": "KEC",
+      "label": "Up",
+      "story": 7,
+      "lastClose": 296.6,
+      "closeDate": "2026-12-17"
+    },
+    {
+      "name": "Shalimar Paints",
+      "ticker": "SHALPAINTS",
+      "label": "Up",
+      "story": 8,
+      "lastClose": 147.31,
+      "closeDate": "2026-12-16"
+    }
+  ],
+  "cards": [
+    {
+      "n": 1,
+      "title": "Brent nears $90 as fresh tanker attacks in West Asia extend oil's two-day rally",
+      "short": "Brent nears $90",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_01.jpg",
+      "movers": [
+        "APOLLOTYRE:Up",
+        "MRF:Up",
+        "CEATLTD:Up",
+        "ASTRAL:Up"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Govt cuts diesel export duty from ₹8 to 50 paise a litre, scraps levy on jet fuel",
+      "short": "Govt cuts diesel export duty from ₹8 to 50 paise a litre, scraps levy on jet fuel",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_02.jpg",
+      "movers": [
+        "RELIANCE:Up"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Rupee ends 0.2% lower at 92.2925 per dollar as Brent climbs 2% to $87.8",
+      "short": "Rupee ends 0.2% lower at 92.2925 per dollar",
+      "source": "Economic Times",
+      "block": "chart",
+      "file": "slide_03.jpg",
+      "movers": []
+    },
+    {
+      "n": 4,
+      "title": "Asian markets rally as Taiwan's TAIEX gains 2.29% and Nikkei 1.75% on Wall Street's AI surge",
+      "short": "Asian markets rally",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_04.jpg",
+      "movers": [
+        "ANANTRAJ:Up",
+        "KAYNES:Up",
+        "SIEMENS:Up",
+        "ABB:Up"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Accenture revenue rises 4%, but FY27 EPS guidance is cut and Q2 outlook misses",
+      "short": "Accenture revenue rises 4%",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_05.jpg",
+      "movers": [
+        "INFY:Watch",
+        "TCS:Watch"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Allahabad HC stays ₹703.66 crore GST demand against Paytm's JV First Games Technology",
+      "short": "Allahabad HC stays ₹703.66 crore GST demand against Paytm's JV First Games Technology",
+      "source": "Mint",
+      "block": "who",
+      "file": "slide_06.jpg",
+      "movers": [
+        "PAYTM:Up"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "KEC International wins new orders worth ₹2,135 crore across businesses",
+      "short": "KEC International wins new orders worth ₹2,135 crore across businesses",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_07.jpg",
+      "movers": [
+        "KEC:Up"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Shalimar Paints to rename itself Infra Market after ₹4,054-crore share swap",
+      "short": "Shalimar Paints to rename itself Infra Market",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_08.jpg",
+      "movers": [
+        "SHALPAINTS:Up"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Honasa Consumer shares jump nearly 8% after ₹1,636-crore block deal",
+      "short": "Honasa Consumer shares jump nearly 8%",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_09.jpg",
+      "movers": [
+        "HONASA:Watch"
+      ]
+    }
+  ],
+  "warnings": []
+}
