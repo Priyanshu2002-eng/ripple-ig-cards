@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-19",
+ "postedAt": null,
+ "mediaId": null,
+ "imageCount": 0,
+ "skipped": "weekend",
+ "stories": [
+  {
+   "n": 1,
+   "title": "Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+   "source": "Mint"
+  },
+  {
+   "n": 2,
+   "title": "Waaree Energies falls 8.36% to a 52-week low after PM Surya Ghar update",
+   "source": "Mint"
+  },
+  {
+   "n": 3,
+   "title": "India bonds end week flat as Brent jumps 4.9% and inflation sits at 6.17%",
+   "source": "Economic Times"
+  },
+  {
+   "n": 4,
+   "title": "Nifty falls 0.75% and Sensex 1.12% for the week as crude rises",
+   "source": "Mint"
+  },
+  {
+   "n": 5,
+   "title": "Micron shares crash 11% after its sales outlook fails to impress",
+   "source": "Mint"
+  },
+  {
+   "n": 6,
+   "title": "Bharat Petroleum gets ₹3,306 crore penalty notices from Tamil Nadu tax department",
+   "source": "CNBC-TV18"
+  },
+  {
+   "n": 7,
+   "title": "Vedanta Aluminium joins FTSE index; Nuvama sees $320 million inflow",
+   "source": "Hindu BusinessLine"
+  },
+  {
+   "n": 8,
+   "title": "Gold set for a second weekly fall as a hawkish Fed keeps investors wary",
+   "source": "Mint"
+  },
+  {
+   "n": 9,
+   "title": "Lupin to sell entire stake in Brazilian arm Medquímica for $40 million",
+   "source": "CNBC-TV18"
+  }
+ ],
+ "letter": null,
+ "cover": null,
+ "session": null,
+ "watchlist": [
+  {
+   "name": "IndusInd Bank",
+   "ticker": "INDUSINDBK",
+   "label": "Up",
+   "story": 1
+  },
+  {
+   "name": "Apollo Tyres",
+   "ticker": "APOLLOTYRE",
+   "label": "Up",
+   "story": 3
+  },
+  {
+   "name": "Vedanta Aluminium Metal",
+   "ticker": "VAML",
+   "label": "Up",
+   "story": 7
+  },
+  {
+   "name": "Waaree Energies",
+   "ticker": "WAAREEENER",
+   "label": "Watch",
+   "story": 2
+  }
+ ],
+ "hashtags": null,
+ "logic": "post-fix v2 lean",
+ "cut": 30,
+ "caption": null,
+ "story": null,
+ "comment": null,
+ "replies": []
+}
