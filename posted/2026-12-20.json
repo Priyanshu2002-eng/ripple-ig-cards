@@ -1,0 +1,93 @@
+{
+ "date": "2026-12-20",
+ "postedAt": null,
+ "mediaId": null,
+ "imageCount": 0,
+ "skipped": "weekend",
+ "stories": [
+  {
+   "n": 1,
+   "title": "ICICI Bank expects two more 25 bp RBI rate hikes, taking repo to 6.5% as inflation hits 6.17%",
+   "source": "Economic Times"
+  },
+  {
+   "n": 2,
+   "title": "IndiGo board clears CFM deal for over 1,000 LEAP-1A engines and a dedicated MRO facility",
+   "source": "CNBC-TV18"
+  },
+  {
+   "n": 3,
+   "title": "BPCL faces Rs 3,306 crore Tamil Nadu VAT penalty in five show cause notices",
+   "source": "Hindu BusinessLine"
+  },
+  {
+   "n": 4,
+   "title": "Aurobindo Pharma buys 70% of a US supplements firm for $115.5 million",
+   "source": "Hindu BusinessLine"
+  },
+  {
+   "n": 5,
+   "title": "Patanjali Foods pauses its Rs 965 crore buyback after the stock fell about 44% in 2026",
+   "source": "Mint"
+  },
+  {
+   "n": 6,
+   "title": "Shalimar Paints takes control of Infra.Market in a Rs 4,054 crore share swap",
+   "source": "Economic Times"
+  },
+  {
+   "n": 7,
+   "title": "Belrise Industries arm to buy Spain's Audeline for EUR 90.82 million, about Rs 950 crore",
+   "source": "CNBC-TV18"
+  },
+  {
+   "n": 8,
+   "title": "Micron falls 6% on a weak outlook, but the Dow gains over 600 points on Wall Street's third straight rise",
+   "source": "Mint"
+  },
+  {
+   "n": 9,
+   "title": "Anglo American's Los Bronces copper mine in Chile ordered shut for 10 days after a new spill",
+   "source": "Mint"
+  }
+ ],
+ "letter": null,
+ "cover": null,
+ "session": null,
+ "watchlist": [
+  {
+   "symbol": "SHALPAINTS",
+   "name": "Shalimar Paints",
+   "label": "Up",
+   "score": 53,
+   "story": 6
+  },
+  {
+   "symbol": "BELRISE",
+   "name": "Belrise Industries",
+   "label": "Up",
+   "score": 53,
+   "story": 7
+  },
+  {
+   "symbol": "INDIGO",
+   "name": "InterGlobe Aviation",
+   "label": "Up",
+   "score": 47,
+   "story": 2
+  },
+  {
+   "symbol": "AUROPHARMA",
+   "name": "Aurobindo Pharma",
+   "label": "Up",
+   "score": 37,
+   "story": 4
+  }
+ ],
+ "hashtags": null,
+ "logic": "post-fix v2 lean",
+ "cut": 30,
+ "caption": null,
+ "story": null,
+ "comment": null
+}
