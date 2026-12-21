@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-21",
+  "feedDate": "Today · 21 Dec 2026",
+  "session": "2026-12-21",
+  "marketOpenToday": true,
+  "letter": "I",
+  "postIndex": 22,
+  "coverKind": "watchlist",
+  "cut": 30.0,
+  "story": "story_watchlist.jpg",
+  "comment": "Which of these 9 stories matters most for your portfolio today? Reply with its number (1-9).",
+  "hashtags": [
+    "#StockMarketIndia",
+    "#StockMarketNews",
+    "#CrudeOil",
+    "#Gold",
+    "#ApolloTyres"
+  ],
+  "watchlist": [
+    {
+      "name": "Apollo Tyres",
+      "ticker": "APOLLOTYRE",
+      "label": "Up",
+      "story": 1,
+      "lastClose": 439.1,
+      "closeDate": "2026-12-18"
+    },
+    {
+      "name": "Tata Motors Passenger Vehicles",
+      "ticker": "TMPV",
+      "label": "Up",
+      "story": 5,
+      "lastClose": 257.1,
+      "closeDate": "2026-12-18"
+    },
+    {
+      "name": "Vedanta",
+      "ticker": "VEDL",
+      "label": "Watch",
+      "story": 6,
+      "lastClose": 230.74,
+      "closeDate": "2026-12-18"
+    },
+    {
+      "name": "Dr Reddy's",
+      "ticker": "DRREDDY",
+      "label": "Down",
+      "story": 7,
+      "lastClose": 1385.7,
+      "closeDate": "2026-12-18"
+    }
+  ],
+  "cards": [
+    {
+      "n": 1,
+      "title": "Brent rises to $91 as Iran steps up tanker attacks and Houthis strike Saudi targets",
+      "short": "Brent rises to $91",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_01.jpg",
+      "movers": [
+        "APOLLOTYRE:Up",
+        "CEATLTD:Up",
+        "MRF:Up",
+        "ASTRAL:Up"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Gold rises 0.6% in Asia as markets await US inflation data for Fed rate clues",
+      "short": "Gold rises 0.6% in Asia",
+      "source": "Economic Times",
+      "block": "who",
+      "file": "slide_02.jpg",
+      "movers": [
+        "IIFL:Watch",
+        "MANAPPURAM:Watch",
+        "MUTHOOTFIN:Watch"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Government raises ₹60,262 cr through disinvestment in 2026, highest in 8 years",
+      "short": "Government raises ₹60,262 cr through disinvestment in 2026, highest in 8 years",
+      "source": "Mint",
+      "block": "chart",
+      "file": "slide_03.jpg",
+      "movers": []
+    },
+    {
+      "n": 4,
+      "title": "Sebi to discuss ₹1 lakh SME IPO limit and easier FPI rules at Dec 22 board meet",
+      "short": "Sebi to discuss ₹1 lakh SME IPO limit and easier FPI rules at Dec 22 board meet",
+      "source": "Mint",
+      "block": "chart",
+      "file": "slide_04.jpg",
+      "movers": []
+    },
+    {
+      "n": 5,
+      "title": "Tata Motors targets 20% PV market share by FY31, aims for 1.8 lakh EV sales by FY27-end",
+      "short": "Tata Motors targets 20% PV market share by FY31, aims for 1.8 lakh EV sales by FY27-end",
+      "source": "Hindu BusinessLine",
+      "block": "who",
+      "file": "slide_05.jpg",
+      "movers": [
+        "TMPV:Up"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Vedanta's Anil Agarwal plans ₹1 lakh crore investment in Bihar",
+      "short": "Vedanta's Anil Agarwal plans ₹1 lakh crore investment in Bihar",
+      "source": "Mint",
+      "block": "who",
+      "file": "slide_06.jpg",
+      "movers": [
+        "VEDL:Watch"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Dr. Reddy's earnings at risk after USFDA CRL delays Abtacept launch, analysts warn",
+      "short": "Dr. Reddy's earnings at risk",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_07.jpg",
+      "movers": [
+        "DRREDDY:Down"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Patanjali Foods to consider revised share buyback terms on January 4",
+      "short": "Patanjali Foods to consider revised share buyback terms on January 4",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_08.jpg",
+      "movers": [
+        "PATANJALI:Watch"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Prime Focus eyes ₹2,000 crore equity raise as forex swings swell debt",
+      "short": "Prime Focus eyes ₹2,000 crore equity raise",
+      "source": "Mint",
+      "block": "who",
+      "file": "slide_09.jpg",
+      "movers": [
+        "PFOCUS:Watch"
+      ]
+    }
+  ],
+  "warnings": []
+}
