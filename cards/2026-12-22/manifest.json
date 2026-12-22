@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-22",
+  "feedDate": "Today · 22 Dec 2026",
+  "session": "2026-12-22",
+  "marketOpenToday": true,
+  "letter": "I",
+  "postIndex": 22,
+  "coverKind": "watchlist",
+  "cut": 30.0,
+  "story": "story_watchlist.jpg",
+  "comment": "Which of these 9 stories matters most for your portfolio today? Reply with its number (1-9).",
+  "hashtags": [
+    "#StockMarketIndia",
+    "#StockMarketNews",
+    "#BankNifty",
+    "#EarningsSeason",
+    "#IIFLFinance"
+  ],
+  "watchlist": [
+    {
+      "name": "IIFL Finance",
+      "ticker": "IIFL",
+      "label": "Down",
+      "story": 3,
+      "lastClose": 458.3,
+      "closeDate": "2026-12-21"
+    },
+    {
+      "name": "Beml",
+      "ticker": "BEML",
+      "label": "Up",
+      "story": 5,
+      "lastClose": 2393.2,
+      "closeDate": "2026-12-21"
+    },
+    {
+      "name": "InterGlobe Aviation",
+      "ticker": "INDIGO",
+      "label": "Up",
+      "story": 7,
+      "lastClose": 5582.0,
+      "closeDate": "2026-12-18"
+    },
+    {
+      "name": "Muthoot Finance",
+      "ticker": "MUTHOOTFIN",
+      "label": "Down",
+      "story": 8,
+      "lastClose": 2465.0,
+      "closeDate": "2026-12-18"
+    }
+  ],
+  "cards": [
+    {
+      "n": 1,
+      "title": "Nifty Bank drops 1.57% to 62,906 as PSU banks lead its steepest fall in a month",
+      "short": "Nifty Bank drops 1.57% to 62,906",
+      "source": "Mint",
+      "block": "who",
+      "file": "slide_01.jpg",
+      "movers": [
+        "MAHABANK:Watch",
+        "BANKINDIA:Watch",
+        "INDIANB:Watch"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "GQG Partners sells nearly ₹39,000 crore of Indian stocks in 2026, with Adani shares a large part",
+      "short": "GQG Partners sells nearly ₹39,000 crore of Indian stocks in 2026, with Adani shares a large part",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_02.jpg",
+      "movers": [
+        "ADANIENT:Watch"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "IIFL Finance crashes 13% to a six-month low on reported ₹9,292 crore tax penalty threat",
+      "short": "IIFL Finance crashes 13% to a six-month low on reported ₹9,292 crore tax penalty threat",
+      "source": "Mint",
+      "block": "who",
+      "file": "slide_03.jpg",
+      "movers": [
+        "IIFL:Down"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Narayana Hrudayalaya tumbles nearly 13% after Executive Vice Chairman Viren Shetty steps down",
+      "short": "Narayana Hrudayalaya tumbles nearly 13%",
+      "source": "Mint",
+      "block": "who",
+      "file": "slide_04.jpg",
+      "movers": [
+        "NH:Watch"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "BEML bags ₹284-crore Defence Ministry order and raises FY27 revenue growth guidance to over 35%",
+      "short": "BEML bags ₹284-crore Defence Ministry order and raises FY27 revenue growth guidance to over 35%",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_05.jpg",
+      "movers": [
+        "BEML:Up"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Rupee falls 4 paise to 92.42 against the dollar, its fourth straight loss",
+      "short": "Rupee falls 4 paise to 92.42 against the dollar, its fourth straight loss",
+      "source": "Economic Times",
+      "block": "chart",
+      "file": "slide_06.jpg",
+      "movers": []
+    },
+    {
+      "n": 7,
+      "title": "Brent stays above $90 a barrel amid Hormuz attacks, up more than 50% this year",
+      "short": "Brent stays above $90 a barrel amid Hormuz attacks, up more than 50% this year",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_07.jpg",
+      "movers": [
+        "INDIGO:Up",
+        "BPCL:Up",
+        "HINDPETRO:Up",
+        "PIDILITIND:Up"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Gold hits a near three-week low as markets see an 85% chance of a January Fed hike",
+      "short": "Gold hits a near three-week low",
+      "source": "Economic Times",
+      "block": "who",
+      "file": "slide_08.jpg",
+      "movers": [
+        "MUTHOOTFIN:Down",
+        "MANAPPURAM:Down",
+        "IIFL:Down"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "India's core sector growth slows to 4.5% in November from 11.6% in October",
+      "short": "India's core sector growth slows to 4.5% in November from 11.6% in October",
+      "source": "CNBC-TV18",
+      "block": "chart",
+      "file": "slide_09.jpg",
+      "movers": []
+    }
+  ],
+  "warnings": []
+}
