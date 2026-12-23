@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-23",
+  "feedDate": "Today · 23 Dec 2026",
+  "session": "2026-12-23",
+  "marketOpenToday": true,
+  "letter": "I",
+  "postIndex": 22,
+  "coverKind": "watchlist",
+  "cut": 30.0,
+  "story": "story_watchlist.jpg",
+  "comment": "Which of these 9 stories matters most for your portfolio today? Reply with its number (1-9).",
+  "hashtags": [
+    "#StockMarketIndia",
+    "#StockMarketNews",
+    "#Nifty50",
+    "#CrudeOil",
+    "#OilNaturalGasCorporation"
+  ],
+  "watchlist": [
+    {
+      "name": "Oil & Natural Gas Corporation",
+      "ticker": "ONGC",
+      "label": "Down",
+      "story": 1,
+      "lastClose": 216.87,
+      "closeDate": "2026-12-21"
+    },
+    {
+      "name": "Larsen & Toubro",
+      "ticker": "LT",
+      "label": "Watch",
+      "story": 5,
+      "lastClose": 4290.0,
+      "closeDate": "2026-12-21"
+    },
+    {
+      "name": "Bharat Electronics",
+      "ticker": "BEL",
+      "label": "Up",
+      "story": 6,
+      "lastClose": 426.15,
+      "closeDate": "2026-12-21"
+    },
+    {
+      "name": "Siemens",
+      "ticker": "SIEMENS",
+      "label": "Down",
+      "story": 7,
+      "lastClose": 3799.6001,
+      "closeDate": "2026-12-21"
+    }
+  ],
+  "cards": [
+    {
+      "n": 1,
+      "title": "Brent slips 0.5% to $93.42 after Trump says no plan to attack Iran",
+      "short": "Brent slips 0.5% to $93.42",
+      "source": "Economic Times",
+      "block": "who",
+      "file": "slide_01.jpg",
+      "movers": [
+        "ONGC:Down",
+        "OIL:Down",
+        "BERGEPAINT:Up",
+        "KANSAINER:Up"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "FIIs sell ₹2,534 crore of equities, DIIs buy ₹3,331 crore as Sensex, Nifty fall again",
+      "short": "FIIs sell ₹2,534 crore of equities, DIIs buy ₹3,331 crore",
+      "source": "CNBC-TV18",
+      "block": "chart",
+      "file": "slide_02.jpg",
+      "movers": []
+    },
+    {
+      "n": 3,
+      "title": "Rupee falls 39 paise to 92.79 against the dollar, fifth straight loss",
+      "short": "Rupee falls 39 paise to 92.79 against the dollar, fifth straight loss",
+      "source": "Hindu BusinessLine",
+      "block": "chart",
+      "file": "slide_03.jpg",
+      "movers": []
+    },
+    {
+      "n": 4,
+      "title": "Vedanta Aluminium approves ₹3,400-crore buyback at ₹425 a share, a 23.6% premium",
+      "short": "Vedanta Aluminium approves ₹3,400-crore buyback at ₹425 a share, a 23.6% premium",
+      "source": "Mint",
+      "block": "who",
+      "file": "slide_04.jpg",
+      "movers": [
+        "VEDL:Watch"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "L&T to buy the other 49% of its power boiler and turbine JVs for ₹662 crore",
+      "short": "L&T to buy the other 49% of its power boiler and turbine JVs for ₹662 crore",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_05.jpg",
+      "movers": [
+        "LT:Watch"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "BEL bags ₹440-crore Navy order for two indigenous electronic warfare systems",
+      "short": "BEL bags ₹440-crore Navy order for two indigenous electronic warfare systems",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_06.jpg",
+      "movers": [
+        "BEL:Up"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "S&P downgrades Nvidia by one notch amid governance concerns and export scrutiny",
+      "short": "S&P downgrades Nvidia by one notch amid governance concerns and export scrutiny",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_07.jpg",
+      "movers": [
+        "SIEMENS:Down",
+        "ANANTRAJ:Down",
+        "ABB:Down",
+        "CGPOWER:Down"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Angel One falls nearly 5% to ₹378.30 on reported promoter stake sale of up to ₹1,400 crore",
+      "short": "Angel One falls nearly 5% to ₹378.30 on reported promoter stake sale of up to ₹1,400 crore",
+      "source": "Mint",
+      "block": "who",
+      "file": "slide_08.jpg",
+      "movers": [
+        "ANGELONE:Watch"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Spot gold holds at $3,602.65 an ounce ahead of US inflation data",
+      "short": "Spot gold holds at $3,602.65 an ounce ahead of US inflation data",
+      "source": "Economic Times",
+      "block": "who",
+      "file": "slide_09.jpg",
+      "movers": [
+        "IIFL:Watch",
+        "MUTHOOTFIN:Watch",
+        "MANAPPURAM:Watch"
+      ]
+    }
+  ],
+  "warnings": []
+}
