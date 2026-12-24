@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-24",
+  "feedDate": "Today · 24 Dec 2026",
+  "session": "2026-12-24",
+  "marketOpenToday": true,
+  "letter": "I",
+  "postIndex": 22,
+  "coverKind": "watchlist",
+  "cut": 30.0,
+  "story": "story_watchlist.jpg",
+  "comment": "Which of these 9 stories matters most for your portfolio today? Reply with its number (1-9).",
+  "hashtags": [
+    "#StockMarketIndia",
+    "#StockMarketNews",
+    "#Nifty50",
+    "#BankNifty",
+    "#LarsenToubro"
+  ],
+  "watchlist": [
+    {
+      "name": "Larsen & Toubro",
+      "ticker": "LT",
+      "label": "Up",
+      "story": 3,
+      "lastClose": 4259.0,
+      "closeDate": "2026-12-22"
+    },
+    {
+      "name": "Bank of India",
+      "ticker": "BANKINDIA",
+      "label": "Watch",
+      "story": 4,
+      "lastClose": 162.8,
+      "closeDate": "2026-12-22"
+    },
+    {
+      "name": "InterGlobe Aviation",
+      "ticker": "INDIGO",
+      "label": "Up",
+      "story": 5,
+      "lastClose": 5473.0,
+      "closeDate": "2026-12-22"
+    },
+    {
+      "name": "Bharat Electronics",
+      "ticker": "BEL",
+      "label": "Up",
+      "story": 8,
+      "lastClose": 426.0,
+      "closeDate": "2026-12-22"
+    }
+  ],
+  "cards": [
+    {
+      "n": 1,
+      "title": "US and China extend trade truce by six months to July 2027 amid chip export row",
+      "short": "US and China extend trade truce by six months to July 2027 amid chip export row",
+      "source": "CNBC-TV18",
+      "block": "chart",
+      "file": "slide_01.jpg",
+      "movers": []
+    },
+    {
+      "n": 2,
+      "title": "RIL acquires 50.94% stake in Network18 from six promoter entities for ₹1,779 crore",
+      "short": "RIL acquires 50.94% stake in Network18 from six promoter entities for ₹1,779 crore",
+      "source": "Hindu BusinessLine",
+      "block": "chart",
+      "file": "slide_02.jpg",
+      "movers": []
+    },
+    {
+      "n": 3,
+      "title": "L&T to buy Mitsubishi's 49% stakes in two power equipment joint ventures for ₹661.5 crore",
+      "short": "L&T to buy Mitsubishi's 49% stakes in two power equipment joint ventures for ₹661.5 crore",
+      "source": "Mint",
+      "block": "who",
+      "file": "slide_03.jpg",
+      "movers": [
+        "LT:Up"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Draft bill proposes raising FDI limit in public sector banks from 20% to 49%",
+      "short": "Draft bill proposes raising FDI limit in public sector banks from 20% to 49%",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_04.jpg",
+      "movers": [
+        "BANKINDIA:Watch",
+        "SBIN:Watch"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Brent eases to $90 as Trump signals no immediate Iran strikes, tanker attacks persist",
+      "short": "Brent eases to $90",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_05.jpg",
+      "movers": [
+        "INDIGO:Up",
+        "BPCL:Up",
+        "HINDPETRO:Up",
+        "PIDILITIND:Up"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Gold slips 0.2% to $3,615.88 as US inflation data fuels Fed rate hike bets",
+      "short": "Gold slips 0.2% to $3,615.88",
+      "source": "Economic Times",
+      "block": "who",
+      "file": "slide_06.jpg",
+      "movers": [
+        "IIFL:Watch",
+        "MUTHOOTFIN:Watch",
+        "MANAPPURAM:Watch"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "FIIs turn marginal buyers at ₹14 crore as DIIs add ₹161 crore; Sensex ends at 83,126",
+      "short": "FIIs turn marginal buyers at ₹14 crore as DIIs add ₹161 crore",
+      "source": "CNBC-TV18",
+      "block": "chart",
+      "file": "slide_07.jpg",
+      "movers": []
+    },
+    {
+      "n": 8,
+      "title": "BEL logs ₹1,035 crore in fresh orders across defence systems and voting machines",
+      "short": "BEL logs ₹1,035 crore in fresh orders across defence systems and voting machines",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_08.jpg",
+      "movers": [
+        "BEL:Up"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Hyundai Motor India CFO Wangdo Hur resigns; Ilsun Yoon to take over from January 1",
+      "short": "Hyundai Motor India CFO Wangdo Hur resigns",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_09.jpg",
+      "movers": [
+        "HYUNDAI:Watch"
+      ]
+    }
+  ],
+  "warnings": []
+}
