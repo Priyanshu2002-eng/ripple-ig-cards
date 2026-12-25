@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-25",
+  "feedDate": "Today · 25 Dec 2026",
+  "session": "2026-12-28",
+  "marketOpenToday": false,
+  "letter": "I",
+  "postIndex": 22,
+  "coverKind": "watchlist",
+  "cut": 30.0,
+  "story": "story_watchlist.jpg",
+  "comment": "Which of these 9 stories matters most for your portfolio Monday? Reply with its number (1-9).",
+  "hashtags": [
+    "#StockMarketIndia",
+    "#StockMarketNews",
+    "#Nifty50",
+    "#Rupee",
+    "#SterliteTechnologies"
+  ],
+  "watchlist": [
+    {
+      "name": "Sterlite Technologies",
+      "ticker": "STLTECH",
+      "label": "Up",
+      "story": 4,
+      "lastClose": 577.2,
+      "closeDate": "2026-12-24"
+    },
+    {
+      "name": "Cyient DLM",
+      "ticker": "CYIENTDLM",
+      "label": "Down",
+      "story": 5,
+      "lastClose": 962.75,
+      "closeDate": "2026-12-23"
+    },
+    {
+      "name": "Devyani International",
+      "ticker": "DEVYANI",
+      "label": "Watch",
+      "story": 7,
+      "lastClose": 120.8,
+      "closeDate": "2026-12-23"
+    },
+    {
+      "name": "InterGlobe Aviation",
+      "ticker": "INDIGO",
+      "label": "Up",
+      "story": 9,
+      "lastClose": 5300.0,
+      "closeDate": "2026-12-24"
+    }
+  ],
+  "cards": [
+    {
+      "n": 1,
+      "title": "Sensex tumbles 840 points, Nifty falls below 25,300 as FMCG, IT and realty stocks drag",
+      "short": "Sensex tumbles 840 points, Nifty falls below 25,300",
+      "source": "CNBC-TV18",
+      "block": "chart",
+      "file": "slide_01.jpg",
+      "movers": []
+    },
+    {
+      "n": 2,
+      "title": "Oil prices, corporate flows push rupee to sharpest weekly fall in sixteen",
+      "short": "Oil prices, corporate flows push rupee to sharpest weekly fall in sixteen",
+      "source": "Economic Times",
+      "block": "chart",
+      "file": "slide_02.jpg",
+      "movers": []
+    },
+    {
+      "n": 3,
+      "title": "RBI sells $23.8 billion net in spot forex market in October",
+      "short": "RBI sells $23.8 billion net in spot forex market in October",
+      "source": "Hindu BusinessLine",
+      "block": "chart",
+      "file": "slide_03.jpg",
+      "movers": []
+    },
+    {
+      "n": 4,
+      "title": "Sterlite Technologies bags $108 million optical connectivity orders from hyperscale partner",
+      "short": "Sterlite Technologies bags $108 million optical connectivity orders from hyperscale partner",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_04.jpg",
+      "movers": [
+        "STLTECH:Up"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Cyient DLM cuts FY27 revenue growth forecast to 20-25% from 25-30%, lowers margin guidance",
+      "short": "Cyient DLM cuts FY27 revenue growth forecast to 20-25% from 25-30%, lowers margin guidance",
+      "source": "Mint",
+      "block": "who",
+      "file": "slide_05.jpg",
+      "movers": [
+        "CYIENTDLM:Down"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "CSB Bank detects unauthorised transactions in customer accounts after suspected cyber incident",
+      "short": "CSB Bank detects unauthorised transactions in customer accounts",
+      "source": "CNBC-TV18",
+      "block": "who",
+      "file": "slide_06.jpg",
+      "movers": [
+        "CSBBANK:Watch"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Devyani International CFO Anupam Kumar resigns, citing opportunities outside the company",
+      "short": "Devyani International CFO Anupam Kumar resigns, citing opportunities outside the company",
+      "source": "Hindu BusinessLine",
+      "block": "who",
+      "file": "slide_07.jpg",
+      "movers": [
+        "DEVYANI:Watch"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
+      "short": "Wall Street higher, dollar dips",
+      "source": "Mint",
+      "block": "chart",
+      "file": "slide_08.jpg",
+      "movers": []
+    },
+    {
+      "n": 9,
+      "title": "Oil steadies with little sign of harm to Hormuz flows",
+      "short": "Oil steadies with little sign of harm to Hormuz flows",
+      "source": "Mint",
+      "block": "who",
+      "file": "slide_09.jpg",
+      "movers": [
+        "INDIGO:Up",
+        "HINDPETRO:Up",
+        "BPCL:Up",
+        "IOC:Up"
+      ]
+    }
+  ],
+  "warnings": []
+}
