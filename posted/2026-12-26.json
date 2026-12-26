@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-26",
+ "postedAt": null,
+ "mediaId": null,
+ "imageCount": 0,
+ "skipped": "weekend",
+ "stories": 9,
+ "letter": null,
+ "cover": null,
+ "session": null,
+ "watchlist": [
+  {
+   "symbol": "BHARATFORG",
+   "name": "Bharat Forge",
+   "label": "Up",
+   "score": 57,
+   "story": 4
+  },
+  {
+   "symbol": "STLTECH",
+   "name": "Sterlite Technologies",
+   "label": "Up",
+   "score": 48,
+   "story": 3
+  },
+  {
+   "symbol": "GROWW",
+   "name": "Billionbrains Garage Ventures",
+   "label": "Up",
+   "score": 38,
+   "story": 7
+  },
+  {
+   "symbol": "TCS",
+   "name": "Tata Consultancy Services",
+   "label": "Up",
+   "score": 35,
+   "story": 2
+  }
+ ],
+ "hashtags": null,
+ "logic": "post-fix v2 lean",
+ "cut": 30,
+ "caption": null,
+ "story": null,
+ "comment": null
+}
